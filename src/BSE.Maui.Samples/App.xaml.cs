@@ -5,8 +5,11 @@
         public App()
         {
             InitializeComponent();
+        }
 
-            MainPage = new BSE.Maui.Samples.Pages.TabbedPage.MainPage();
+        protected override Window CreateWindow(IActivationState? activationState)
+        {
+            return new Window(new BSE.Maui.Samples.Pages.TabbedPage.MainPage());
         }
     }
 }
